@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Cart state lives in a React context persisted to localStorage; pure cart math is in src/lib/cart-logic.ts (tested). Why: demo-only checkout, no backend.
+- Menu data is static in src/lib/menu.ts; images are CDN asset pointers mapped in src/lib/images.ts.
